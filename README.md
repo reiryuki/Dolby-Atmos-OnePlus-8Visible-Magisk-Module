@@ -34,12 +34,12 @@ v1.2.5 https://move2link.co/180e0a2
 - Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
 - Fix sepolicy denials in Android 17
 
-v1.2.4 https://move2link.co/7461d8a
+v1.2.4
 - Update libmagiskpolicy.so from Magisk (debug) 31.0 (31000)
 - Prepare /storage/emulated/"$UID"/Android/data/$PKG/ directories
 - Add a new optional dolby.mod_xml to let users to use any modified/custom dax-default.xml. Please read Optionals below.
 
-v1.2.3 https://move2link.co/6517d23
+v1.2.3
 - Fix manifest.xml detection bug in some ROMs
 - Fix sepolicy denial
 
